@@ -100,6 +100,7 @@ em, i.accent, .accent-serif{
 
 /* ---------- Cover / splash first page: logo + positioning only ---------- */
 .cover-hero{
+  position:relative;
   min-height:88vh; display:flex; flex-direction:column; align-items:center; justify-content:center;
   text-align:center; padding:80px 24px; background:var(--bg); border-bottom:1px solid var(--line);
 }
@@ -115,6 +116,23 @@ em, i.accent, .accent-serif{
   text-shadow:0 0 12px rgba(29,78,216,.6);
 }
 .cover-sub{max-width:620px; color:var(--muted); font-size:16.5px; line-height:1.75; margin:0 auto;}
+.scroll-cue{
+  position:absolute; left:50%; bottom:34px; transform:translateX(-50%);
+  display:flex; flex-direction:column; align-items:center; gap:8px;
+  color:var(--muted); font-family:'Inter Tight',sans-serif; font-size:11px;
+  letter-spacing:.14em; text-transform:uppercase; transition:color .15s;
+}
+.scroll-cue:hover{color:var(--neon-blue);}
+.scroll-cue .chevron{
+  width:30px; height:30px; border-radius:50%; border:1px solid var(--line-blue);
+  display:flex; align-items:center; justify-content:center;
+  animation:scrollCueBounce 2s ease-in-out infinite;
+}
+.scroll-cue svg{width:14px; height:14px;}
+@keyframes scrollCueBounce{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(5px);}
+}
 .glow-tagline{
   font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
   color:var(--white); font-size:18px;
@@ -284,7 +302,7 @@ section{padding:72px 0;}
 
 /* ---------- "Still New Way Projects" divisions reminder ---------- */
 .divisions-strip{border-top:1px solid var(--line);}
-.divisions-grid{display:grid; grid-template-columns:repeat(6,1fr); gap:0;}
+.divisions-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:0;}
 
 /* ---------- Founder bio: compact, elegant two-column ---------- */
 .founder-card{
