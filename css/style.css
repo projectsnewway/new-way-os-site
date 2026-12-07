@@ -102,7 +102,11 @@ em, i.accent, .accent-serif{
 .cover-hero{
   position:relative;
   min-height:88vh; display:flex; flex-direction:column; align-items:center; justify-content:center;
-  text-align:center; padding:80px 24px; background:var(--bg); border-bottom:1px solid var(--line);
+  text-align:center; padding:80px 24px; border-bottom:1px solid var(--line);
+  background:
+    radial-gradient(ellipse 60% 55% at 50% 38%, rgba(29,78,216,0.4) 0%, rgba(29,78,216,0) 70%),
+    radial-gradient(ellipse 90% 60% at 50% 100%, rgba(29,78,216,0.12) 0%, rgba(29,78,216,0) 60%),
+    var(--bg);
 }
 .cover-hero .glow-lockup{flex-direction:column; text-align:center; margin-bottom:0; gap:26px;}
 .cover-tagline{
@@ -142,7 +146,10 @@ em, i.accent, .accent-serif{
 /* ---------- Page hero ---------- */
 .page-hero{
   position:relative; overflow:hidden;
-  background:var(--bg); color:var(--white);
+  background:
+    radial-gradient(ellipse 55% 60% at 20% 0%, rgba(29,78,216,0.3) 0%, rgba(29,78,216,0) 65%),
+    var(--bg);
+  color:var(--white);
   padding:84px 0 70px;
   border-bottom:1px solid var(--line);
 }
@@ -250,7 +257,10 @@ section{padding:72px 0;}
 
 /* ---------- CTA band ---------- */
 .cta-band{
-  position:relative; overflow:hidden; background:var(--bg-panel); color:var(--white);
+  position:relative; overflow:hidden; color:var(--white);
+  background:
+    radial-gradient(ellipse 60% 80% at 50% 50%, rgba(29,78,216,0.28) 0%, rgba(29,78,216,0) 70%),
+    var(--bg-panel);
   padding:70px 0; text-align:center; border-top:1px solid var(--line); border-bottom:1px solid var(--line);
 }
 .cta-band .container{position:relative; z-index:2;}
@@ -330,6 +340,37 @@ section{padding:72px 0;}
 .founder-card .role{color:var(--neon-blue); font-family:'Inter Tight',sans-serif; font-weight:600; font-size:13px; letter-spacing:.05em; text-transform:uppercase; margin-bottom:12px;}
 .founder-card p{color:var(--body); font-size:15px; margin-bottom:14px;}
 .founder-card .linkedin{display:inline-flex; align-items:center; gap:8px; color:var(--neon-blue); font-weight:600; font-size:14px;}
+
+/* ---------- Timeline / milestone stepper (glowing dots on a vertical line) ---------- */
+.timeline{position:relative; margin-top:40px; padding-left:38px; max-width:640px;}
+.timeline::before{
+  content:''; position:absolute; left:9px; top:4px; bottom:4px; width:2px;
+  background:linear-gradient(var(--neon-blue), rgba(29,78,216,0.1));
+}
+.timeline-item{position:relative; padding-bottom:36px;}
+.timeline-item:last-child{padding-bottom:0;}
+.timeline-dot{
+  position:absolute; left:-38px; top:1px; width:20px; height:20px; border-radius:50%;
+  background:var(--bg-panel-2); border:2px solid var(--neon-blue);
+  box-shadow:0 0 0 4px rgba(29,78,216,0.12), 0 0 14px rgba(29,78,216,.65);
+}
+.timeline-num{
+  font-family:'Inter Tight',sans-serif; color:var(--neon-blue); font-weight:600; font-size:12px; margin-bottom:6px; letter-spacing:.06em;
+}
+.timeline-item h3{font-size:18px; margin-bottom:6px;}
+.timeline-item p{color:var(--muted); margin:0; font-size:14.5px;}
+
+/* ---------- Live updates email capture ---------- */
+.updates-form{display:flex; gap:12px; flex-wrap:wrap; margin-top:26px;}
+.updates-form input{
+  flex:1; min-width:220px; background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px;
+  padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;
+}
+.updates-form button{border:none; cursor:pointer;}
+.updates-empty{
+  border:1px dashed var(--line-blue); border-radius:var(--radius); padding:18px 20px;
+  color:var(--muted); font-size:14.5px; margin-top:22px; background:rgba(29,78,216,0.05);
+}
 
 /* ---------- New-section marker (neon blue accent) ---------- */
 .new-section-flag{
