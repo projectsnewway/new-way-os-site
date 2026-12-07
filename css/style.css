@@ -181,13 +181,25 @@ section{padding:72px 0;}
 .card .num{font-family:'Inter Tight',sans-serif; font-weight:700; font-size:36px; color:var(--heading);}
 .card .label{color:var(--muted); font-size:14px; margin-top:6px;}
 
-/* Division / service card (matches "01 Brand Strategy" style) */
+/* Division / service card (matches "01 Brand Strategy" style) — list collapsed behind an expand toggle */
 .division{border-right:1px solid var(--line); padding-right:28px;}
 .division:last-child{border-right:none;}
 .division .division-num{font-family:'Inter Tight',sans-serif; color:var(--neon-blue); font-weight:600; font-size:13px; margin-bottom:10px;}
-.division h3{font-size:19px; margin-bottom:14px;}
-.division ul{list-style:none; margin:0; padding:0;}
+.division h3{font-size:19px; margin-bottom:0; display:inline;}
+.division ul{list-style:none; margin:14px 0 0; padding:0;}
 .division li{color:var(--muted); font-size:14px; padding:5px 0;}
+.division summary{
+  cursor:pointer; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:12px;
+}
+.division summary::-webkit-details-marker{display:none;}
+.division summary::marker{content:'';}
+.division .toggle-icon{
+  flex-shrink:0; width:22px; height:22px; border-radius:50%; border:1px solid var(--line-blue);
+  display:flex; align-items:center; justify-content:center; color:var(--neon-blue); font-size:15px; line-height:1;
+  transition:transform .2s;
+}
+.division details[open] .toggle-icon{transform:rotate(45deg);}
+.division summary:hover h3{color:var(--neon-blue);}
 
 .service-row{padding:26px 0; border-top:1px solid var(--line);}
 .service-row:first-child{border-top:none;}
