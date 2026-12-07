@@ -273,12 +273,10 @@
   <div class="container" style="max-width:720px;">
     <div class="eyebrow">Live Updates</div>
     <h2>Follow what we're building.</h2>
-    <p>Real-time project updates — client wins, New Way OS releases, events like the Makhado Business Summit — are posted live inside the New Way Hub, not on this page.</p>
-    <div class="updates-empty">Live updates run through the New Way Hub. Open it below to see what's in progress right now.</div>
-    <div style="margin-top:24px; display:flex; gap:14px; flex-wrap:wrap;">
-      <a href="https://newwayprojects.co.za/request" class="btn btn-gold">Open the New Way Hub</a>
-      <a href="https://wa.me/27727285062" class="btn btn-outline">Ask us anything directly</a>
-    </div>
+    <p>Short updates on new projects, launches and milestones — client wins, New Way OS releases, events like the Makhado Business Summit.</p>
+    <div class="updates-empty" id="updatesEmpty">No updates yet. Once a new project starts, short updates are posted here.</div>
+    <div id="updatesList" class="updates-list"></div>
+    <p class="muted" style="margin-top:20px; font-size:13px;">Prefer WhatsApp? <a href="https://wa.me/27727285062" style="color:var(--neon-blue); font-weight:600;">Ask us anything directly</a>.</p>
   </div>
 </section>
 
@@ -374,5 +372,6 @@
 </div>
 
 <script src="js/main.js"></script>
+<script src="js/updates.js"></script>
 </body>
 </html>

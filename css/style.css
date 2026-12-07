@@ -375,6 +375,14 @@ section{padding:72px 0;}
   border:1px dashed var(--line-blue); border-radius:var(--radius); padding:18px 20px;
   color:var(--muted); font-size:14.5px; margin-top:22px; background:rgba(29,78,216,0.05);
 }
+.updates-list{margin-top:22px; display:flex; flex-direction:column; gap:20px;}
+.update-item{border-left:2px solid var(--line-blue); padding-left:18px;}
+.update-date{
+  font-family:'Inter Tight',sans-serif; color:var(--neon-blue); font-size:12px; font-weight:600;
+  letter-spacing:.05em; text-transform:uppercase; margin-bottom:4px;
+}
+.update-item h3{font-size:17px; margin-bottom:4px;}
+.update-item p{color:var(--muted); margin:0; font-size:14.5px;}
 
 /* ---------- New-section marker (neon blue accent) ---------- */
 .new-section-flag{
