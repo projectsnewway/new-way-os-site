@@ -1,0 +1,19 @@
+# New Way Projects
+
+> New Way Projects is a strategic growth and brand development company based in South Africa, helping ambitious businesses grow through branding, marketing, creative production, digital work, business growth strategy, and AI technology and business systems (New Way OS).
+
+New Way Projects works across seven divisions: Brand Strategy, Creative, Digital, Marketing, Business Growth, Production, and AI & Business Systems. The company is based in South Africa and serves clients nationally. Its co-founder is Lutendo Tshipuke.
+
+New Way OS is New Way Projects' own business operating system: sales, clients, finance, marketing and staff in one place, with AI agents, an AI camera system, and signed digital proposals.
+
+## Pages
+
+- [Home](https://newwayproject.co.za/): company overview, services, featured client work, mission and contact details.
+- [New Way OS](https://newwayproject.co.za/new-way-os.html): details of the New Way OS product — what it does, how signed proposals and the AI camera system work, and who it's built for.
+
+## Contact
+
+- WhatsApp / phone: +27 72 728 5062
+- Email: projects@newwayprojects.co.za
+
+Note: this file is an informal, optional convention for describing a site to AI systems. It is not a guarantee of indexing, citation or ranking by any AI product.

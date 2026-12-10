@@ -1,0 +1,91 @@
+# New Way Projects — robots.txt
+# https://newwayproject.co.za
+#
+# This is a small, fully public marketing site. Nothing here requires a login,
+# so there is nothing to disallow for ordinary crawlers. (Reminder to ourselves:
+# robots.txt is a courtesy convention, not access control — it does not secure
+# anything. The separate New Way OS application is not part of this codebase
+# and is not reachable from this domain.)
+
+User-agent: *
+Allow: /
+
+# --- Mainstream search engines ---
+User-agent: Googlebot
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+# --- AI "answer" / search-discovery bots ---
+# These power live AI search and chat answers (e.g. ChatGPT Search, Claude's
+# web search, Perplexity, Copilot/Bing AI, Siri/Spotlight, Alexa, Gemini in
+# Search). Allowed, since the goal is to be found and cited by AI search.
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Amazonbot
+Allow: /
+
+User-agent: DuckAssistBot
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+User-agent: MistralAI-User
+Allow: /
+
+User-agent: GoogleOther
+Allow: /
+
+User-agent: Google-CloudVertexBot
+Allow: /
+
+# --- AI model-training crawlers ---
+# These collect content to train AI models rather than to answer a live
+# search query. Left allowed by default because the goal of this project is
+# maximum visibility for New Way Projects wherever AI systems might describe
+# or recommend businesses. If you would rather a specific company not train
+# on this site's content, change its line below to "Disallow: /" — that is a
+# business decision, not a technical one, and can be changed any time.
+User-agent: GPTBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+User-agent: CCBot
+Allow: /
+
+Sitemap: https://newwayproject.co.za/sitemap.xml
