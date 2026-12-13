@@ -25,6 +25,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@350;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
+<!-- Analytics: add your real Google tag / Meta pixel ID in js/tracking-config.js (one place, site-wide). Nothing fires until you do. -->
+<script src="js/tracking-config.js"></script>
+<script src="js/tracking-loader.js"></script>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,7 +39,7 @@
       "url": "https://newwayproject.co.za/",
       "logo": "https://newwayproject.co.za/img/nw-mark.png",
       "image": "https://newwayproject.co.za/img/nw-mark.png",
-      "description": "New Way Projects is a strategic growth and brand development company helping ambitious businesses dominate their industries through branding, marketing, technology and business strategy.",
+      "description": "New Way Projects builds custom business systems, cyber security, a Digital Headquarters and AI camera systems for businesses across South Africa.",
       "areaServed": "South Africa",
       "founder": {
         "@type": "Person",
@@ -85,14 +88,13 @@
       </span>
     </a>
     <nav class="site-nav" id="siteNav">
-      <a href="index.html#about">About</a>
-      <a href="index.html#services">Services</a>
-      <a href="new-way-os.html" class="current">New Way OS</a>
+      <a href="custom-systems.html">Custom Systems</a>
       <a href="cyber-security.html">Cyber Security</a>
+      <a href="#digital-hq" class="current">Digital HQ</a>
+      <a href="#ai-cameras">AI Cameras</a>
       <a href="index.html#work">Work</a>
-      <a href="index.html#insights">Insights</a>
       <a href="index.html#contact">Contact</a>
-      <a href="https://wa.me/27727285062" class="nav-cta">Book a Session</a>
+      <a href="https://wa.me/27727285062?text=Hi%2C%20I'd%20like%20to%20book%20a%20strategy%20session%20with%20New%20Way%20Projects." class="nav-cta" data-wa-label="nav_book_session">Book a Session</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -100,7 +102,7 @@
   </div>
 </header>
 
-<section class="page-hero">
+<section class="page-hero tech-grid-bg">
   <div class="container">
     <div class="glow-lockup">
       <div class="logo-hero"><img src="img/nw-mark.png" alt="New Way Projects logo" width="512" height="512"></div>
@@ -111,14 +113,26 @@
     <p>New Way OS 2.0 is the new generation of our business system: your sales, clients, money, marketing and staff in one place, with AI agents that do the work and cameras that watch what you cannot. If your business needs something different, we build a custom system around it.</p>
     <p>Most businesses run on a spread of WhatsApp chats, spreadsheets, paper and memory. New Way OS replaces that with one digital headquarters. Your team works from one screen. Your AI agents answer customers, chase leads, post on social media and write proposals. Your cameras report what happened on the floor and compare it with what you sold. You see all of it, live, from any device. And when an off-the-shelf system will not fit, New Way Projects designs and builds one made for your business.</p>
     <div style="margin-top:30px; display:flex; gap:14px; flex-wrap:wrap;">
-      <a href="https://wa.me/27727285062" class="btn btn-gold">Book a demo</a>
-      <a href="https://wa.me/27727285062" class="btn btn-outline">Ask about a custom system</a>
+      <a href="https://wa.me/27727285062?text=Hi%2C%20I'd%20like%20to%20know%20more%20about%20Digital%20Headquarters." class="btn btn-gold" data-wa-label="os_hero_demo">Book a demo</a>
+      <a href="https://wa.me/27727285062?text=Hi%2C%20I'd%20like%20a%20quote%20for%20a%20custom%20business%20system." class="btn btn-outline" data-wa-label="os_hero_custom_system">Ask about a custom system</a>
     </div>
     <ul class="content-list" style="margin-top:34px; list-style:none; padding-left:0;">
       <li style="padding-left:0;">✓&nbsp; One system for the whole business, not ten apps that do not talk to each other.</li>
       <li style="padding-left:0;">✓&nbsp; AI agents that act, then report back, instead of waiting to be asked.</li>
       <li style="padding-left:0;">✓&nbsp; Built in South Africa, with Yoco payments, WhatsApp and local languages.</li>
     </ul>
+  </div>
+</section>
+
+<section>
+  <div class="container" style="max-width:780px; text-align:center;">
+    <div class="eyebrow"><span class="live-dot"></span>Live inside New Way OS</div>
+    <h2>This is the real system. No mockups.</h2>
+    <p class="lede">Reception — the screen you land on when you log in.</p>
+    <div class="media-frame" style="margin-top:30px;">
+      <img src="img/screenshot-reception.jpg" alt="New Way OS Reception screen, with Vhonani Rasila at the front desk" width="800" height="512" loading="lazy">
+    </div>
+    <p class="media-cap">Reception: ask Vhonani anything about the business, or head straight through to the dashboard.</p>
   </div>
 </section>
 
@@ -195,6 +209,7 @@
     <a href="#signed-proposals">Signed Proposals</a>
     <a href="#ai-cameras">AI Cameras</a>
     <a href="#ai-agents">AI Agents</a>
+    <a href="#team">Meet the Team</a>
     <a href="#potential">The potential</a>
   </div>
 </nav>
@@ -218,7 +233,7 @@
       <li><strong>Draft with AI.</strong> Describe the proposal you want and the agent writes it in your layout for you to preview and publish.</li>
     </ul>
     <p><strong style="color:var(--heading);">Built to be yours:</strong> Each business can run its own copy of 2.0 on its own hosting, with its own AI credits and its own branding. It is private by default, with every feature switched on only when you want it.</p>
-    <a href="https://wa.me/27727285062" class="btn btn-dark">See New Way OS 2.0 in action</a>
+    <a href="https://wa.me/27727285062?text=Hi%2C%20I'd%20like%20to%20see%20New%20Way%20OS%202.0%20in%20action." class="btn btn-dark" data-wa-label="os2_in_action">See New Way OS 2.0 in action</a>
   </div>
 </section>
 
@@ -227,6 +242,7 @@
     <div class="section-head left">
       <div class="eyebrow">Your digital headquarters</div>
       <h2>One system for the whole business.</h2>
+      <p class="offer-price" style="margin-top:14px;">From<span class="amount">R1,500 / month</span></p>
     </div>
     <p>New Way OS is the business operating system built by New Way Projects. We run our own company on it, and we built it from real stock that disappeared, staff schedules, late payments, content that never got posted and customers who were never followed up on.</p>
     <p><strong style="color:var(--heading);">What it is:</strong> A Digital Headquarters for your business. You open it and land on Reception, where messages, approvals and tasks wait for you. From the menu you move into Sales, Clients, Marketing, Finance, Operations and your team's workspace. Every area shares the same client and money records, so nothing is typed twice.</p>
@@ -238,6 +254,7 @@
       <li>Pop-up reminders for the things owners forget: expenses, invoices, bank statements, approvals and proposals waiting to be sent.</li>
     </ul>
     <p><strong style="color:var(--heading);">Getting started:</strong> We set the system up for your business and train your team virtually over two days. After that you run it yourself, with support and regular updates.</p>
+    <a href="https://wa.me/27727285062?text=Hi%2C%20I'd%20like%20to%20know%20more%20about%20Digital%20Headquarters." class="btn btn-dark" data-wa-label="digital_hq_section">Ask about Digital HQ</a>
   </div>
 </section>
 
@@ -271,7 +288,7 @@
       <li><strong>Grow.</strong> Updates, new features and support continue after launch, and the system can add AI agents, cameras and proposals as you need them.</li>
     </ol>
     <p><strong style="color:var(--heading);">Ways to have it:</strong> A monthly plan, a white-label system carrying your brand, or your own copy to own, with your own hosting and a yearly renewal for updates.</p>
-    <a href="https://wa.me/27727285062" class="btn btn-dark">Tell us what you need built</a>
+    <a href="https://wa.me/27727285062?text=Hi%2C%20I'd%20like%20a%20quote%20for%20a%20custom%20business%20system." class="btn btn-dark" data-wa-label="custom_section_cta">Tell us what you need built</a>
   </div>
 </section>
 
@@ -310,7 +327,14 @@
       <div class="eyebrow">Signed Proposals</div>
       <h2>Send a proposal that protects your ideas, tracks who read it and gets you paid.</h2>
     </div>
-    <p>A proposal is not a PDF in an inbox. In New Way OS every proposal is a private page with its own link. Your client opens it, types their name, reads it, and pays the deposit from the same page. You see everything that happens.</p>
+    <div class="grid-2" style="align-items:start; margin-bottom:8px;">
+      <div>
+        <p>A proposal is not a PDF in an inbox. In New Way OS every proposal is a private page with its own link. Your client opens it, types their name, reads it, and pays the deposit from the same page. You see everything that happens.</p>
+      </div>
+      <div class="media-frame">
+        <img src="img/screenshot-proposals.jpg" alt="New Way OS Proposals list, tracked from draft through to accepted" width="800" height="512" loading="lazy">
+      </div>
+    </div>
     <p style="font-weight:600; color:var(--heading); margin-bottom:10px;">How it works for your client:</p>
     <ol class="content-list">
       <li>They open a private link and see a branded cover: the New Way logo glowing and breathing, the name of the business, who the proposal is for and the date.</li>
@@ -336,11 +360,16 @@
 <section id="ai-cameras" class="section-alt">
   <div class="container">
     <div class="section-head left">
-      <div class="eyebrow">AI Camera system <span class="pilot-badge">In pilot</span></div>
+      <div class="eyebrow">AI Camera system <span class="pilot-badge live">In pilot</span></div>
       <h2>Cameras that tell you what happened, not just show it.</h2>
     </div>
-    <p>Most cameras record everything and nobody watches. The New Way AI camera system turns your footage into a short report you can read in a minute, and sets it beside your real sales so you can see whether the floor matches the till.</p>
-    <p style="font-weight:600; color:var(--heading); margin-bottom:10px;">What it does:</p>
+    <div class="grid-2" style="align-items:start; margin-bottom:8px;">
+      <p>Most cameras record everything and nobody watches. The New Way AI camera system turns your footage into a short report you can read in a minute, and sets it beside your real sales so you can see whether the floor matches the till.</p>
+      <div class="media-frame">
+        <img src="img/ai-smart-cameras.jpg" alt="Network dome and bullet cameras used in the New Way AI camera system" width="550" height="480" loading="lazy">
+      </div>
+    </div>
+    <p style="font-weight:600; color:var(--heading); margin-bottom:10px;"><span class="live-dot"></span>What it does:</p>
     <ul class="content-list">
       <li><strong>Live view from anywhere.</strong> Open any camera from the system at any hour of the day, and zoom in on the picture.</li>
       <li><strong>Reports on request.</strong> The AI reads the footage recorded since the last report and writes what it saw: how many people, what was happening and anything unusual. It reads footage only when you ask, so you pay for reports, not for constant watching.</li>
@@ -391,6 +420,7 @@
       </li>
     </ul>
     <p class="muted">The AI Camera system is proven end to end on one live camera and site. A dedicated recording box, farm and kitchen sites, and a steadier connection are rolling out next. The options above are built to order for businesses that need them.</p>
+    <a href="https://wa.me/27727285062?text=Hi%2C%20I'd%20like%20to%20know%20more%20about%20the%20AI%20camera%20system." class="btn btn-dark" data-wa-label="ai_cameras_section">Ask about AI cameras</a>
   </div>
 </section>
 
@@ -417,6 +447,9 @@
     <p><strong style="color:var(--heading);">WhatsApp agent.</strong> It greets people warmly, finds out what they need, answers from your Knowledge Base, follows up every three days with something of value, and works toward a deposit. When it does not know, it says so and hands over to a team member with the full context.</p>
 
     <p><strong style="color:var(--heading);">Boardroom.</strong> Ask your agents a question or give them a task. They can message a client for you and tell you honestly whether the message was sent.</p>
+    <div class="media-frame" style="max-width:620px; margin:0 0 28px;">
+      <img src="img/screenshot-boardroom.jpg" alt="New Way OS Boardroom, starting a meeting by choosing which AI agents attend" width="800" height="512" loading="lazy">
+    </div>
 
     <p><strong style="color:var(--heading);">Digital Headquarters Office.</strong> A live office view shows each function as a room, with agents visiting the Brain, working the Super Business Function and moving between desks, so you see the business at work.</p>
 
@@ -425,6 +458,83 @@
     <p><strong style="color:var(--heading);">Notes and Ideas.</strong> Write down an idea at any time. Each week the agents review the waiting ideas in the boardroom and report back.</p>
 
     <p><strong style="color:var(--heading);">Languages and control.</strong> Create content in the official South African languages. <span class="pilot-badge">Rolling out</span> AI use is metered, with a clear balance, spend cap and low-credit warning, so costs never surprise you.</p>
+  </div>
+</section>
+
+<section id="team" class="section-alt">
+  <div class="container">
+    <div class="section-head left">
+      <div class="eyebrow"><span class="live-dot"></span>Meet the team</div>
+      <h2>Ten AI employees, each with a real job.</h2>
+      <p class="lede">The AI Office shows your team at their desks — every one reasons in real time, nothing here is scripted.</p>
+    </div>
+    <div class="media-frame" style="max-width:820px; margin-bottom:40px;">
+      <img src="img/screenshot-ai-office.jpg" alt="New Way OS AI Office, showing the AI team each at their own desk" width="800" height="512" loading="lazy">
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-photo"><img src="https://api.dicebear.com/9.x/avataaars/svg?seed=ceo&amp;size=160&amp;top=bun&amp;hairColor=2c1b18&amp;skinColor=d08b5b&amp;clothing=blazerAndSweater&amp;clothesColor=262e33&amp;eyes=default&amp;mouth=smile&amp;eyebrows=defaultNatural&amp;accessoriesProbability=0&amp;facialHairProbability=0&amp;backgroundColor=transparent" alt="Naledi Mokoena" loading="lazy" width="160" height="160"></div>
+        <div class="team-name">Naledi Mokoena</div>
+        <div class="team-role">Chief of Staff to the owner</div>
+        <span class="team-tag">AI agent</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="https://api.dicebear.com/9.x/avataaars/svg?seed=sales&amp;size=160&amp;top=shortWaved&amp;hairColor=2c1b18&amp;skinColor=ae5d29&amp;clothing=blazerAndShirt&amp;clothesColor=25557c&amp;eyes=happy&amp;mouth=smile&amp;eyebrows=raisedExcitedNatural&amp;accessoriesProbability=0&amp;facialHairProbability=0&amp;backgroundColor=transparent" alt="Tshepo Nkosi" loading="lazy" width="160" height="160"></div>
+        <div class="team-name">Tshepo Nkosi</div>
+        <div class="team-role">Owns the pipeline, researches leads</div>
+        <span class="team-tag">AI agent</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="https://api.dicebear.com/9.x/avataaars/svg?seed=marketing&amp;size=160&amp;top=curly&amp;hairColor=4a312c&amp;skinColor=edb98a&amp;clothing=blazerAndSweater&amp;clothesColor=3c4f5c&amp;eyes=side&amp;mouth=twinkle&amp;eyebrows=flatNatural&amp;accessoriesProbability=100&amp;facialHairProbability=0&amp;backgroundColor=transparent&amp;accessories=round&amp;accessoriesColor=262e33" alt="Ayanda Dlamini" loading="lazy" width="160" height="160"></div>
+        <div class="team-name">Ayanda Dlamini</div>
+        <div class="team-role">Positioning, campaigns and content</div>
+        <span class="team-tag">AI agent</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="https://api.dicebear.com/9.x/avataaars/svg?seed=outreach&amp;size=160&amp;top=shavedSides&amp;hairColor=2c1b18&amp;skinColor=614335&amp;clothing=blazerAndShirt&amp;clothesColor=929598&amp;eyes=default&amp;mouth=default&amp;eyebrows=defaultNatural&amp;accessoriesProbability=0&amp;facialHairProbability=0&amp;backgroundColor=transparent" alt="Sipho Ndlovu" loading="lazy" width="160" height="160"></div>
+        <div class="team-name">Sipho Ndlovu</div>
+        <div class="team-role">Client and prospect communication</div>
+        <span class="team-tag">AI agent</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="https://api.dicebear.com/9.x/avataaars/svg?seed=finance&amp;size=160&amp;top=straight02&amp;hairColor=2c1b18&amp;skinColor=d08b5b&amp;clothing=blazerAndSweater&amp;clothesColor=262e33&amp;eyes=default&amp;mouth=serious&amp;eyebrows=flatNatural&amp;accessoriesProbability=100&amp;facialHairProbability=0&amp;backgroundColor=transparent&amp;accessories=prescription02&amp;accessoriesColor=262e33" alt="Palesa Molefe" loading="lazy" width="160" height="160"></div>
+        <div class="team-name">Palesa Molefe</div>
+        <div class="team-role">Accounts receivable and revenue</div>
+        <span class="team-tag">AI agent</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="https://api.dicebear.com/9.x/avataaars/svg?seed=operations&amp;size=160&amp;top=shortFlat&amp;hairColor=2c1b18&amp;skinColor=ae5d29&amp;clothing=blazerAndShirt&amp;clothesColor=3c4f5c&amp;eyes=default&amp;mouth=default&amp;eyebrows=defaultNatural&amp;accessoriesProbability=0&amp;facialHairProbability=100&amp;backgroundColor=transparent&amp;facialHair=beardLight&amp;facialHairColor=2c1b18" alt="Mulalo Ramabulana" loading="lazy" width="160" height="160"></div>
+        <div class="team-name">Mulalo Ramabulana</div>
+        <div class="team-role">Project delivery and tasks</div>
+        <span class="team-tag">AI agent</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="https://api.dicebear.com/9.x/avataaars/svg?seed=research&amp;size=160&amp;top=shortRound&amp;hairColor=2c1b18&amp;skinColor=614335&amp;clothing=blazerAndSweater&amp;clothesColor=25557c&amp;eyes=side&amp;mouth=serious&amp;eyebrows=raisedExcitedNatural&amp;accessoriesProbability=100&amp;facialHairProbability=100&amp;backgroundColor=transparent&amp;accessories=prescription02&amp;accessoriesColor=262e33&amp;facialHair=beardMedium&amp;facialHairColor=2c1b18" alt="Khathutshelo Mudau" loading="lazy" width="160" height="160"></div>
+        <div class="team-name">Khathutshelo Mudau</div>
+        <div class="team-role">Market and prospect intelligence</div>
+        <span class="team-tag">AI agent</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="https://api.dicebear.com/9.x/avataaars/svg?seed=customer_data&amp;size=160&amp;top=bob&amp;hairColor=4a312c&amp;skinColor=edb98a&amp;clothing=blazerAndSweater&amp;clothesColor=929598&amp;eyes=happy&amp;mouth=smile&amp;eyebrows=defaultNatural&amp;accessoriesProbability=0&amp;facialHairProbability=0&amp;backgroundColor=transparent" alt="Lerato Sithole" loading="lazy" width="160" height="160"></div>
+        <div class="team-name">Lerato Sithole</div>
+        <div class="team-role">Keeps the client records clean</div>
+        <span class="team-tag">AI agent</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="https://api.dicebear.com/9.x/avataaars/svg?seed=receptionist&amp;size=160&amp;top=straight01&amp;hairColor=2c1b18&amp;skinColor=d78774&amp;clothing=blazerAndShirt&amp;clothesColor=0d1730&amp;eyes=happy&amp;mouth=smile&amp;eyebrows=defaultNatural&amp;accessoriesProbability=0&amp;facialHairProbability=0&amp;backgroundColor=transparent" alt="Vhonani Rasila" loading="lazy" width="160" height="160"></div>
+        <div class="team-name">Vhonani Rasila</div>
+        <div class="team-role">Front desk and company knowledge</div>
+        <span class="team-tag">AI agent</span>
+      </div>
+      <div class="team-card">
+        <div class="team-photo"><img src="https://api.dicebear.com/9.x/avataaars/svg?seed=people_ops&amp;size=160&amp;top=longButNotTooLong&amp;hairColor=4a312c&amp;skinColor=ae5d29&amp;clothing=blazerAndSweater&amp;clothesColor=25557c&amp;eyes=default&amp;mouth=smile&amp;eyebrows=defaultNatural&amp;accessoriesProbability=0&amp;facialHairProbability=0&amp;backgroundColor=transparent" alt="Nkhumeleni Mudau" loading="lazy" width="160" height="160"></div>
+        <div class="team-name">Nkhumeleni Mudau</div>
+        <div class="team-role">People operations, the Team Portal</div>
+        <span class="team-tag">AI agent</span>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:28px; max-width:680px;">Every employee has a name, a role and a job description, and works through your own data. For each one you choose how much freedom they have: manual, semi-automatic or fully automatic.</p>
+    <a href="https://wa.me/27727285062?text=Hi%2C%20I'd%20like%20to%20see%20New%20Way%20OS%20and%20the%20AI%20team." class="btn btn-dark" data-wa-label="team_section_cta" style="margin-top:12px;">Meet the team on WhatsApp</a>
   </div>
 </section>
 
@@ -464,8 +574,8 @@
   <div class="container">
     <h2>Ready to see New Way OS running?</h2>
     <p>Book a short demo, or start a conversation on WhatsApp and tell us about your business.</p>
-    <a href="https://wa.me/27727285062" class="btn btn-gold">Book a demo</a>
-    <a href="https://wa.me/27727285062" class="btn btn-outline">Start a conversation on WhatsApp</a>
+    <a href="https://wa.me/27727285062?text=Hi%2C%20I'd%20like%20to%20know%20more%20about%20Digital%20Headquarters." class="btn btn-gold" data-wa-label="os_cta_demo">Book a demo</a>
+    <a href="https://wa.me/27727285062" class="btn btn-outline" data-wa-label="os_cta_whatsapp">Start a conversation on WhatsApp</a>
   </div>
 </section>
 
@@ -493,14 +603,14 @@
       <a href="#os2">New Way OS 2.0</a>
       <a href="#signed-proposals">Signed Proposals</a>
       <a href="#ai-cameras">AI Cameras</a>
-      <a href="#ai-agents">AI Agents</a>
+      <a href="#team">Meet the Team</a>
     </div>
     <div class="footer-contact">
       <h4>Get in touch</h4>
       <a href="https://wa.me/27727285062">WhatsApp: 072 728 5062</a>
       <a href="mailto:projects@newwayprojects.co.za">projects@newwayprojects.co.za</a>
-      <a href="https://newwayprojects.co.za/request">Digital HQ</a>
       <a href="cyber-security.html">Cyber Security</a>
+      <p class="business-hours">Mon – Fri, 08:00–17:00</p>
     </div>
   </div>
   <div class="footer-bottom container">&copy; 2026 New Way Projects. All rights reserved.</div>
@@ -511,7 +621,7 @@
     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
     <span>Digital HQ</span>
   </a>
-  <a href="https://wa.me/27727285062" class="fab-whatsapp" aria-label="Chat on WhatsApp">
+  <a href="https://wa.me/27727285062" class="fab-whatsapp" aria-label="Chat on WhatsApp" data-wa-label="floating_fab">
     <svg viewBox="0 0 32 32" fill="#fff"><path d="M16.004 3C9.37 3 4 8.37 4 15.004c0 2.37.68 4.59 1.86 6.47L4 29l7.73-1.82a11.94 11.94 0 0 0 4.27.79h.004C22.63 28 28 22.63 28 15.996 28 9.37 22.64 3 16.004 3zm0 21.7c-1.37 0-2.71-.37-3.88-1.07l-.278-.165-4.59 1.08 1.1-4.47-.18-.29a9.65 9.65 0 0 1-1.48-5.17c0-5.35 4.35-9.7 9.71-9.7 5.35 0 9.7 4.35 9.7 9.7 0 5.36-4.35 9.6-9.6 9.6zm5.3-7.25c-.29-.145-1.71-.845-1.975-.94-.265-.1-.46-.145-.655.145s-.75.94-.92 1.135c-.17.195-.34.22-.63.075-.29-.145-1.225-.45-2.335-1.435-.863-.77-1.445-1.72-1.615-2.01-.17-.29-.018-.445.127-.59.13-.13.29-.34.435-.51.145-.17.195-.29.29-.485.095-.195.048-.365-.024-.51-.075-.145-.655-1.575-.9-2.16-.237-.57-.48-.49-.655-.5-.17-.008-.365-.01-.56-.01s-.51.075-.78.365c-.265.29-1.015.99-1.015 2.42 0 1.43 1.04 2.81 1.185 3 .145.195 2.05 3.13 4.97 4.39.695.3 1.235.48 1.655.61.695.22 1.33.19 1.83.115.56-.085 1.71-.7 1.95-1.375.24-.675.24-1.255.17-1.375-.07-.12-.265-.195-.555-.34z"/></svg>
   </a>
 </div>

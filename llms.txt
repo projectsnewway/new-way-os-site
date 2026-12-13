@@ -1,20 +1,22 @@
 # New Way Projects
 
-> New Way Projects is a strategic growth and brand development company based in South Africa, helping ambitious businesses grow through branding, marketing, creative production, digital work, business growth strategy, and AI technology and business systems (New Way OS).
+> New Way Projects is a South African company that builds custom business systems (from R25,000), cyber security services (from R1,800/month), a Digital Headquarters subscription (from R1,500/month) and a smart AI camera system — alongside branding, marketing and creative production. Marketing, branding and brand strategy are offered separately, by application only, for large companies.
 
-New Way Projects works across eight divisions: Brand Strategy, Creative, Digital, Marketing, Business Growth, Production, AI & Business Systems, and Cyber Security. The company is based in South Africa and serves clients nationally. Its co-founder is Lutendo Tshipuke.
+New Way Projects' main offers, in priority order: (1) Custom Business Systems — built around sales, clients, orders, stock, staff, finance, marketing and reports, with AI; New Way OS is the system New Way Projects itself runs on. (2) Cyber Security — audits, penetration testing, POPIA compliance, staff training and incident response, for any business with a website, network or till. (3) Digital Headquarters — one place to run the business, with AI agents working alongside the team. (4) Smart AI Camera System (in pilot) — live view and AI reporting set beside real sales. (5) Marketing, branding and brand strategy — exclusive, by application only, for large companies; not marketed to small businesses.
 
-New Way OS is New Way Projects' own business operating system: sales, clients, finance, marketing and staff in one place, with AI agents, an AI camera system, and signed digital proposals.
+The company also runs its original eight divisions (Brand Strategy, Creative, Digital, Marketing, Business Growth, Production, Custom Business Systems, Cyber Security) as "More Services" on the homepage. The company is based in South Africa and serves clients nationally, with no public street address (service-area business). Its co-founder is Lutendo Tshipuke. Hours: Monday to Friday, 08:00–17:00, closed Saturday and Sunday.
 
 ## Pages
 
-- [Home](https://newwayproject.co.za/): company overview, services, featured client work, mission and contact details.
-- [New Way OS](https://newwayproject.co.za/new-way-os.html): details of the New Way OS product — what it does, how signed proposals and the AI camera system work, and who it's built for.
-- [Cyber Security](https://newwayproject.co.za/cyber-security.html): security audits, penetration testing, network security, data protection and POPIA compliance support, staff security training and incident response.
+- [Home](https://newwayproject.co.za/): main offers and pricing, featured client work, "more services", mission and contact details.
+- [Custom Business Systems](https://newwayproject.co.za/custom-systems.html): what's included, real examples already built, how a custom build works, pricing from R25,000.
+- [Cyber Security](https://newwayproject.co.za/cyber-security.html): security audits, penetration testing, network security, data protection and POPIA compliance support, staff security training and incident response, from R1,800/month.
+- [New Way OS](https://newwayproject.co.za/new-way-os.html): the Digital Headquarters product (from R1,500/month), signed proposals, the AI camera system (with pricing for optional smart-glasses add-ons), and AI agents.
 
 ## Contact
 
 - WhatsApp / phone: +27 72 728 5062
 - Email: projects@newwayprojects.co.za
+- Hours: Monday to Friday, 08:00–17:00 (closed Saturday and Sunday)
 
 Note: this file is an informal, optional convention for describing a site to AI systems. It is not a guarantee of indexing, citation or ranking by any AI product.
