@@ -101,7 +101,7 @@
       <a href="new-way-os.html#ai-cameras">AI Cameras</a>
       <a href="index.html#work">Work</a>
       <a href="index.html#contact">Contact</a>
-      <a href="mailto:projects@newwayprojects.co.za?subject=Book%20a%20Strategy%20Session&body=Hi%2C%20I%27d%20like%20to%20book%20a%20strategy%20session%20with%20New%20Way%20Projects.%0D%0A%0D%0ABusiness%20name%3A%20%0D%0AWhat%20I%20need%3A%20" class="nav-cta" data-wa-label="nav_book_session">Book a Session</a>
+      <a href="#enquire" class="nav-cta js-enquire" data-wa-label="nav_book_session" data-subject="Book a Strategy Session" data-message="Hi, I'd like to book a strategy session with New Way Projects.">Book a Session</a>
     </nav>
     <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
       <span></span><span></span><span></span>
@@ -117,7 +117,7 @@
     <p class="offer-price" style="margin-top:20px;">From<span class="amount">R1,800 / month</span></p>
     <div style="margin-top:14px; display:flex; gap:14px; flex-wrap:wrap;">
       <a href="https://www.newwayprojects.co.za/order?offer=cyber-security" class="btn btn-gold" data-wa-label="cyber_hero_order">Order now</a>
-      <a href="mailto:projects@newwayprojects.co.za?subject=Cyber%20Security%20Review&body=Hi%2C%20I%27d%20like%20to%20ask%20about%20cyber%20security%20for%20my%20business.%0D%0A%0D%0ABusiness%20name%3A%20%0D%0AWhat%20I%20need%3A%20" class="btn btn-outline" data-wa-label="cyber_hero_review">Book a Security Review</a>
+      <a href="#enquire" class="btn btn-outline js-enquire" data-wa-label="cyber_hero_review" data-subject="Cyber Security Review" data-message="Hi, I'd like to ask about cyber security for my business.">Book a Security Review</a>
     </div>
   </div>
 </section>
@@ -200,8 +200,32 @@
   <div class="container">
     <h2>Not sure how exposed your business is?</h2>
     <p>Start with a conversation — we'll tell you honestly what matters and what doesn't.</p>
-    <a href="mailto:projects@newwayprojects.co.za?subject=Cyber%20Security%20Review&body=Hi%2C%20I%27d%20like%20to%20ask%20about%20cyber%20security%20for%20my%20business.%0D%0A%0D%0ABusiness%20name%3A%20%0D%0AWhat%20I%20need%3A%20" class="btn btn-gold" data-wa-label="cyber_cta_review">Book a Security Review</a>
+    <a href="#enquire" class="btn btn-gold js-enquire" data-wa-label="cyber_cta_review" data-subject="Cyber Security Review" data-message="Hi, I'd like to ask about cyber security for my business.">Book a Security Review</a>
     <a href="index.html" class="btn btn-outline">Back to Home</a>
+  </div>
+</section>
+
+<section id="enquire" class="section-alt">
+  <div class="container" style="max-width:860px;">
+    <div class="eyebrow">Enquire</div>
+    <h2>Tell us what you need, right here.</h2>
+    <p class="lede">Write your message below — we'll get back to you within 24 hours.</p>
+    <div class="grid-2" style="margin-top:30px; align-items:start;">
+      <form id="enquiryForm" action="mailto:projects@newwayprojects.co.za" method="post" enctype="text/plain" style="display:flex; flex-direction:column; gap:14px;">
+        <input type="text" name="name" placeholder="Your Name" required style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
+        <input type="email" name="email" placeholder="Email Address" required style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
+        <input type="tel" name="phone" placeholder="Phone Number" style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
+        <input type="text" name="business" placeholder="Business Name" style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
+        <textarea name="message" placeholder="Tell us what you need" rows="4" required style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif; resize:vertical;"></textarea>
+        <button type="submit" class="btn btn-gold" style="border:none; cursor:pointer;">Send Message</button>
+        <p class="muted" style="font-size:13px; margin:0;">Opens your email app to send this to projects@newwayprojects.co.za — if nothing happens when you click Send, your device has no default mail app set, and you can email us directly at that address instead.</p>
+      </form>
+      <div>
+        <p><strong style="color:var(--heading);">Phone / WhatsApp:</strong> +27 72 728 5062</p>
+        <p><strong style="color:var(--heading);">Email:</strong> projects@newwayprojects.co.za</p>
+        <a href="https://wa.me/27727285062" class="btn btn-outline" style="margin-top:10px;" data-wa-label="enquire_chat">Chat on WhatsApp</a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -227,7 +251,7 @@
     <div class="footer-links">
       <h4>Cyber Security</h4>
       <a href="cyber-security.html">Overview</a>
-      <a href="mailto:projects@newwayprojects.co.za?subject=Cyber%20Security%20Review&body=Hi%2C%20I%27d%20like%20to%20ask%20about%20cyber%20security%20for%20my%20business.%0D%0A%0D%0ABusiness%20name%3A%20%0D%0AWhat%20I%20need%3A%20">Book a Security Review</a>
+      <a href="#enquire" class="js-enquire" data-subject="Cyber Security Review" data-message="Hi, I'd like to ask about cyber security for my business.">Book a Security Review</a>
       <a href="new-way-os.html">New Way OS</a>
     </div>
     <div class="footer-contact">

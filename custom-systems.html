@@ -96,7 +96,7 @@
     </a>
     <nav class="site-nav" id="siteNav" style="gap:18px;">
       <a href="index.html">Home</a>
-      <a href="mailto:projects@newwayprojects.co.za?subject=Custom%20System%20Quote&body=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20custom%20business%20system.%0D%0A%0D%0ABusiness%20name%3A%20%0D%0AWhat%20I%20need%3A%20" class="nav-cta" data-wa-label="nav_custom_system_quote">Get a Quote</a>
+      <a href="#enquire" class="nav-cta js-enquire" data-wa-label="nav_custom_system_quote" data-subject="Custom System Quote" data-message="Hi, I'd like a quote for a custom business system.">Get a Quote</a>
     </nav>
   </div>
 </header>
@@ -111,7 +111,7 @@
         <p class="offer-price" style="margin-top:20px;">Starting from<span class="amount">R25,000</span></p>
         <div style="margin-top:20px; display:flex; gap:14px; flex-wrap:wrap;">
           <a href="https://www.newwayprojects.co.za/order?offer=custom-system" class="btn btn-gold" data-wa-label="hero_custom_system_order">Order now</a>
-          <a href="mailto:projects@newwayprojects.co.za?subject=Custom%20System%20Quote&body=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20custom%20business%20system.%0D%0A%0D%0ABusiness%20name%3A%20%0D%0AWhat%20I%20need%3A%20" class="btn btn-outline" data-wa-label="hero_custom_system_quote">Ask by email</a>
+          <a href="#enquire" class="btn btn-outline js-enquire" data-wa-label="hero_custom_system_quote" data-subject="Custom System Quote" data-message="Hi, I'd like a quote for a custom business system.">Ask by email</a>
         </div>
       </div>
       <div class="media-frame">
@@ -212,7 +212,7 @@
           <li><strong>It lands inside the system.</strong> Your request reaches us as a priority notification, so nothing sits unread.</li>
         </ul>
         <p class="muted" style="margin-top:16px;">Prefer WhatsApp instead?</p>
-        <a href="mailto:projects@newwayprojects.co.za?subject=Custom%20System%20Quote&body=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20custom%20business%20system.%0D%0A%0D%0ABusiness%20name%3A%20%0D%0AWhat%20I%20need%3A%20" class="btn btn-outline" data-wa-label="order_section_whatsapp">Request by email instead</a>
+        <a href="#enquire" class="btn btn-outline js-enquire" data-wa-label="order_section_whatsapp" data-subject="Custom System Quote" data-message="Hi, I'd like a quote for a custom business system.">Request by email instead</a>
       </div>
     </div>
   </div>
@@ -223,7 +223,31 @@
     <h2>Ready to build the system that runs your business?</h2>
     <p>Tell us how your business works today — we'll tell you what we'd build, from R25,000.</p>
     <a href="https://www.newwayprojects.co.za/order?offer=custom-system" class="btn btn-gold" data-wa-label="cta_band_custom_system">Send your details</a>
-    <a href="mailto:projects@newwayprojects.co.za?subject=Custom%20System%20Quote&body=Hi%2C%20I%27d%20like%20a%20quote%20for%20a%20custom%20business%20system.%0D%0A%0D%0ABusiness%20name%3A%20%0D%0AWhat%20I%20need%3A%20" class="btn btn-outline" data-wa-label="cta_band_custom_system_wa">Ask by email</a>
+    <a href="#enquire" class="btn btn-outline js-enquire" data-wa-label="cta_band_custom_system_wa" data-subject="Custom System Quote" data-message="Hi, I'd like a quote for a custom business system.">Ask by email</a>
+  </div>
+</section>
+
+<section id="enquire" class="section-alt">
+  <div class="container" style="max-width:860px;">
+    <div class="eyebrow">Enquire</div>
+    <h2>Tell us what you need, right here.</h2>
+    <p class="lede">Write your message below — we'll get back to you within 24 hours.</p>
+    <div class="grid-2" style="margin-top:30px; align-items:start;">
+      <form id="enquiryForm" action="mailto:projects@newwayprojects.co.za" method="post" enctype="text/plain" style="display:flex; flex-direction:column; gap:14px;">
+        <input type="text" name="name" placeholder="Your Name" required style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
+        <input type="email" name="email" placeholder="Email Address" required style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
+        <input type="tel" name="phone" placeholder="Phone Number" style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
+        <input type="text" name="business" placeholder="Business Name" style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
+        <textarea name="message" placeholder="Tell us what you need" rows="4" required style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif; resize:vertical;"></textarea>
+        <button type="submit" class="btn btn-gold" style="border:none; cursor:pointer;">Send Message</button>
+        <p class="muted" style="font-size:13px; margin:0;">Opens your email app to send this to projects@newwayprojects.co.za — if nothing happens when you click Send, your device has no default mail app set, and you can email us directly at that address instead.</p>
+      </form>
+      <div>
+        <p><strong style="color:var(--heading);">Phone / WhatsApp:</strong> +27 72 728 5062</p>
+        <p><strong style="color:var(--heading);">Email:</strong> projects@newwayprojects.co.za</p>
+        <a href="https://wa.me/27727285062" class="btn btn-outline" style="margin-top:10px;" data-wa-label="enquire_chat">Chat on WhatsApp</a>
+      </div>
+    </div>
   </div>
 </section>
 
