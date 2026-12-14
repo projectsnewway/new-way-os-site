@@ -526,11 +526,32 @@ section{padding:72px 0;}
   text-align:center; margin:40px 0 20px; font-size:13px; letter-spacing:.05em;
   text-transform:uppercase; color:var(--muted); font-family:'Inter Tight',sans-serif; font-weight:600;
 }
-.team-mini-row{display:flex; flex-wrap:wrap; justify-content:center; gap:22px 16px;}
-.team-mini-item{width:72px; text-align:center;}
-.team-photo.sm{width:56px; height:56px; margin:0 auto 8px;}
-.team-mini-name{font-size:11.5px; color:var(--body); line-height:1.3;}
+.team-mini-row{display:flex; flex-wrap:wrap; justify-content:center; gap:28px 20px;}
+.team-mini-item{width:116px; text-align:center; transition:width .2s;}
+.team-mini-item:has(.team-mini-profile[open]){width:280px; text-align:left;}
+.team-photo.sm{width:76px; height:76px; margin:0 auto 10px;}
+.team-mini-name{font-size:12.5px; font-weight:600; color:var(--body); line-height:1.3;}
 .team-mini-more{display:block; text-align:center; margin-top:22px; font-size:13.5px;}
+
+.team-mini-profile{margin-top:8px;}
+.team-mini-profile summary{
+  cursor:pointer; list-style:none; display:inline-flex; align-items:center; gap:6px;
+  font-size:11.5px; font-weight:600; color:var(--neon-blue); font-family:'Inter Tight',sans-serif;
+}
+.team-mini-profile summary::-webkit-details-marker{display:none;}
+.team-mini-profile summary::marker{content:'';}
+.team-mini-profile summary .toggle-icon{
+  flex-shrink:0; width:16px; height:16px; border-radius:50%; border:1px solid var(--line-blue);
+  display:flex; align-items:center; justify-content:center; font-size:12px; line-height:1; transition:transform .2s;
+}
+.team-mini-profile[open]{display:block;}
+.team-mini-profile[open] summary{justify-content:flex-start;}
+.team-mini-item:not(:has(.team-mini-profile[open])) .team-mini-profile summary{justify-content:center;}
+.team-mini-profile[open] summary .toggle-icon{transform:rotate(45deg);}
+.team-mini-profile-body{margin-top:10px; text-align:left;}
+.team-mini-profile-body p{color:var(--body); font-size:12px; line-height:1.55; margin:0 0 8px;}
+.team-mini-profile-body p:last-child{margin-bottom:0;}
+.team-mini-profile-body p strong{color:var(--heading);}
 
 @media (max-width: 900px){
   .divisions-grid{grid-template-columns:repeat(3,1fr); gap:24px;}
