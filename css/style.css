@@ -652,6 +652,60 @@ section{padding:72px 0;}
 .team-mini-profile-body p:last-child{margin-bottom:0;}
 .team-mini-profile-body p strong{color:var(--heading);}
 
+/* ---------- Genuine "was" price (strikethrough anchor next to the real price) ---------- */
+.price-was{
+  display:block; color:var(--muted); text-decoration:line-through; font-weight:500;
+  font-size:14px; opacity:.75; margin-bottom:2px;
+}
+.offer-card.featured .price-was{color:#94a3b8;}
+.request-option-price .price-was{display:inline; margin-right:6px; font-size:12px;}
+
+/* ---------- "See what's included" expansion (custom system offer card) ---------- */
+.offer-expand{margin:16px 0 4px; text-align:left;}
+.offer-expand summary{
+  cursor:pointer; list-style:none; display:inline-flex; align-items:center; gap:8px;
+  font-size:13.5px; font-weight:600; color:var(--neon-blue); font-family:'Inter Tight',sans-serif;
+}
+.offer-card.featured .offer-expand summary{color:var(--neon-blue);}
+.offer-expand summary::-webkit-details-marker{display:none;}
+.offer-expand summary::marker{content:'';}
+.offer-expand summary .toggle-icon{
+  flex-shrink:0; width:20px; height:20px; border-radius:50%; border:1px solid var(--line-blue);
+  display:flex; align-items:center; justify-content:center; font-size:14px; line-height:1; transition:transform .2s;
+}
+.offer-expand[open] summary .toggle-icon{transform:rotate(45deg);}
+.offer-expand-body{margin-top:14px;}
+.offer-expand-body .content-list{margin-bottom:0; font-size:14px;}
+.offer-card.featured .offer-expand-body .content-list li strong{color:#0b1220;}
+.offer-card.featured .offer-expand-body .content-list{color:#334155;}
+
+/* ---------- Section-ending mini CTA (a clear next step where a section used to just stop) ---------- */
+.section-cta{margin-top:28px; font-size:14.5px;}
+.section-cta a{color:var(--neon-blue); font-weight:600; font-family:'Inter Tight',sans-serif;}
+.section-cta a:hover{text-decoration:underline;}
+
+/* ---------- Services directory page ---------- */
+.services-directory{display:flex; flex-direction:column; gap:0;}
+.service-item{
+  padding:34px 0; border-top:1px solid var(--line);
+}
+.service-item:first-child{border-top:none;}
+.service-item-head{
+  display:flex; align-items:flex-start; justify-content:space-between; gap:20px; flex-wrap:wrap;
+  margin-bottom:10px;
+}
+.service-item-head h2{font-size:21px; margin-bottom:0;}
+.service-item .offer-price{margin-bottom:0; text-align:right;}
+.service-item p{max-width:640px;}
+
+/* ---------- Trust / safety note (honest, no fabricated badges) ---------- */
+.trust-note{
+  max-width:640px; line-height:1.6;
+  background:rgba(255,255,255,0.03); border:1px solid var(--line); border-radius:var(--radius);
+  padding:14px 18px; font-size:13.5px; color:var(--muted); margin-top:16px;
+}
+.trust-icon{font-size:15px; margin-right:8px;}
+
 @media (max-width: 900px){
   .divisions-grid{grid-template-columns:repeat(3,1fr); gap:24px;}
   .division{border-right:none; padding-right:0; border-bottom:1px solid var(--line); padding-bottom:20px;}
