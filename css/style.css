@@ -102,18 +102,23 @@ em, i.accent, .accent-serif{
 
 /* ---------- Cover / splash first page: logo + positioning only ---------- */
 .cover-hero{
-  position:relative;
+  position:relative; overflow:hidden;
   min-height:88vh; display:flex; flex-direction:column; align-items:center; justify-content:center;
   text-align:center; padding:80px 24px; border-bottom:1px solid var(--line);
   background:
+    radial-gradient(ellipse 55% 50% at 92% 6%, rgba(236,72,153,.32) 0%, rgba(236,72,153,0) 68%),
+    radial-gradient(ellipse 65% 55% at 100% 0%, rgba(249,115,22,.22) 0%, rgba(249,115,22,0) 65%),
+    radial-gradient(ellipse 55% 50% at 4% 96%, rgba(20,184,166,.28) 0%, rgba(20,184,166,0) 68%),
+    radial-gradient(ellipse 65% 55% at 0% 100%, rgba(139,92,246,.24) 0%, rgba(139,92,246,0) 65%),
     radial-gradient(ellipse 60% 55% at 50% 38%, rgba(29,78,216,0.4) 0%, rgba(29,78,216,0) 70%),
     radial-gradient(ellipse 90% 60% at 50% 100%, rgba(29,78,216,0.12) 0%, rgba(29,78,216,0) 60%),
     var(--bg);
 }
-.cover-hero .glow-lockup{flex-direction:column; text-align:center; margin-bottom:0; gap:26px;}
+.cover-hero .glow-lockup{flex-direction:column; text-align:center; margin-bottom:0; gap:26px; position:relative; z-index:1;}
+.cover-hero .cover-eyebrow, .cover-hero .cover-sub, .cover-hero .scroll-cue{position:relative; z-index:1;}
 .cover-tagline{
-  font-family:'Cormorant Garamond', serif; font-style:italic; font-weight:300;
-  color:var(--white); font-size:clamp(24px,4vw,36px); margin-bottom:20px;
+  font-family:'Inter Tight', sans-serif; font-style:normal; font-weight:800;
+  color:var(--white); font-size:clamp(26px,4.2vw,40px); margin-bottom:20px; letter-spacing:-.01em;
   text-shadow:0 0 14px rgba(29,78,216,.6), 0 0 30px rgba(29,78,216,.35);
 }
 .cover-eyebrow{
@@ -166,6 +171,7 @@ em, i.accent, .accent-serif{
 /* ---------- Sections ---------- */
 section{padding:72px 0;}
 .section-alt{background:var(--bg-panel);}
+.section-black{background:#000000;}
 .section-panel{background:var(--bg-panel-2);}
 .section-head{max-width:680px; margin:0 auto 40px;}
 .section-head.left{margin:0 0 36px;}
@@ -187,6 +193,12 @@ section{padding:72px 0;}
   padding:28px; box-shadow:var(--shadow);
 }
 .card.center{text-align:center; display:flex; flex-direction:column; align-items:center; justify-content:center;}
+#outcomes .grid-3 .card{
+  border-top:3px solid #a3e635; border-color:#a3e635 rgba(255,255,255,.1) rgba(255,255,255,.1);
+  box-shadow:0 0 0 1px rgba(163,230,53,.1), var(--shadow); transition:box-shadow .2s, transform .2s;
+}
+#outcomes .grid-3 .card:hover{box-shadow:0 0 24px rgba(163,230,53,.25); transform:translateY(-2px);}
+#outcomes .grid-3 .card h3{color:#a3e635;}
 .card .num{font-family:'Inter Tight',sans-serif; font-weight:700; font-size:36px; color:var(--heading);}
 .card .label{color:var(--muted); font-size:14px; margin-top:6px;}
 
@@ -315,9 +327,9 @@ section{padding:72px 0;}
 .fab-whatsapp svg{width:28px; height:28px;}
 
 /* ---------- Client logo grid ---------- */
-.clients-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(150px,1fr)); gap:18px;}
+.clients-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(110px,1fr)); gap:10px;}
 .client-card{
-  background:#ffffff; border-radius:12px; padding:16px; height:108px;
+  background:#ffffff; border-radius:10px; padding:10px; height:72px;
   display:flex; align-items:center; justify-content:center;
   border:1px solid var(--line); overflow:hidden;
 }
@@ -405,15 +417,52 @@ section{padding:72px 0;}
   padding:30px; box-shadow:var(--shadow); display:flex; flex-direction:column; height:100%;
 }
 .offer-card.featured{
-  background:linear-gradient(160deg, var(--bg-panel-2) 0%, rgba(29,78,216,0.16) 100%);
-  border:1px solid var(--line-blue); padding:40px;
+  background:#ffffff; border:1px solid #e2e8f0; padding:40px;
+  position:relative; overflow:hidden; box-shadow:0 20px 44px -22px rgba(15,23,42,.25);
 }
+.offer-card.featured::before{
+  content:''; position:absolute; inset:0; z-index:0; pointer-events:none;
+  background:
+    radial-gradient(ellipse 50% 60% at 90% 12%, rgba(236,72,153,.22) 0%, rgba(236,72,153,0) 70%),
+    radial-gradient(ellipse 55% 60% at 102% 0%, rgba(249,115,22,.18) 0%, rgba(249,115,22,0) 65%),
+    radial-gradient(ellipse 48% 58% at 96% 88%, rgba(20,184,166,.20) 0%, rgba(20,184,166,0) 70%),
+    radial-gradient(ellipse 40% 50% at 55% 100%, rgba(139,92,246,.14) 0%, rgba(139,92,246,0) 70%);
+}
+.offer-card.featured > *{position:relative; z-index:1;}
+.offer-card.featured h3{color:#0b1220;}
+.offer-card.featured p{color:#3c4758;}
+.offer-card.featured .eyebrow{text-shadow:none;}
+.offer-card.featured .offer-price{color:#64748b;}
+.offer-card.featured .offer-price .amount{color:#0b1220;}
+.offer-card.featured .btn-outline{color:#0b1220 !important; border-color:#cbd5e1;}
+.offer-card.featured .btn-outline:hover{background:rgba(15,23,42,.05);}
+.offer-card.featured .media-frame{border-color:#e2e8f0; background:#f1f5f9;}
 .offer-card .eyebrow{margin-bottom:10px;}
 .offer-card h3{font-size:20px; margin-bottom:8px;}
 .offer-card.featured h3{font-size:27px; max-width:460px;}
 .offer-card p{color:var(--body); font-size:14.5px; margin-bottom:16px;}
 .offer-card.featured p{font-size:16px; max-width:520px;}
 .offers-row{display:grid; grid-template-columns:repeat(4,1fr); gap:24px; margin-bottom:28px;}
+.offers-row .offer-card{
+  background:#ffffff; border:1px solid #e2e8f0; position:relative; overflow:hidden;
+  box-shadow:0 16px 34px -20px rgba(15,23,42,.25);
+}
+.offers-row .offer-card::before{
+  content:''; position:absolute; inset:0; z-index:0; pointer-events:none;
+  background:radial-gradient(ellipse 85% 70% at 100% 0%, var(--card-neon, rgba(47,107,255,.22)) 0%, rgba(47,107,255,0) 68%);
+}
+.offers-row .offer-card > *{position:relative; z-index:1;}
+.offers-row .offer-card h3{color:#0b1220;}
+.offers-row .offer-card p{color:#3c4758;}
+.offers-row .offer-card .eyebrow{text-shadow:none;}
+.offers-row .offer-card .offer-price{color:#64748b;}
+.offers-row .offer-card .offer-price .amount{color:#0b1220;}
+.offers-row .offer-card .btn-outline{color:#0b1220 !important; border-color:#cbd5e1;}
+.offers-row .offer-card .btn-outline:hover{background:rgba(15,23,42,.05);}
+.offers-row .offer-card:nth-child(1){--card-neon: rgba(47,107,255,.24);}
+.offers-row .offer-card:nth-child(2){--card-neon: rgba(139,92,246,.22);}
+.offers-row .offer-card:nth-child(3){--card-neon: rgba(20,184,166,.24);}
+.offers-row .offer-card:nth-child(4){--card-neon: rgba(236,72,153,.22);}
 .offer-price{
   font-family:'Inter Tight',sans-serif; font-weight:600; color:var(--muted);
   font-size:13px; margin-bottom:18px; letter-spacing:.01em; text-transform:uppercase;
@@ -476,6 +525,16 @@ section{padding:72px 0;}
 @keyframes gridDrift{
   0%{background-position:0 0, 0 0;}
   100%{background-position:42px 42px, -42px 42px;}
+}
+
+/* Faint photographic wash behind the "New Way OS in 2028" section */
+.system-2028-bg{position:relative; isolation:isolate;}
+.system-2028-bg::before{
+  content:''; position:absolute; inset:0; z-index:-1; opacity:.25;
+  background-image:url('img/system-circuit-bg.jpg');
+  background-size:cover; background-position:center;
+  -webkit-mask-image:radial-gradient(ellipse 75% 70% at 85% 15%, #000 35%, transparent 80%);
+  mask-image:radial-gradient(ellipse 75% 70% at 85% 15%, #000 35%, transparent 80%);
 }
 
 /* ---------- Meet the AI Team ---------- */
