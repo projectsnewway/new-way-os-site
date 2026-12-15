@@ -637,6 +637,68 @@
         </details>
       </div>
     </div>
+
+    <div class="request-picker" id="requestPicker">
+      <div class="eyebrow"><span class="live-dot"></span>Request or Order Directly</div>
+      <h3>Everything on our request page, right here.</h3>
+      <p class="lede" style="margin-bottom:0;">Choose what you need below. We'll take you straight to the right place to complete it — the same secure request and order system behind <span style="white-space:nowrap;">newwayprojects.co.za/request</span>.</p>
+
+      <div class="request-options" role="radiogroup" aria-label="Choose a service to request or order">
+        <label class="request-option">
+          <input type="radio" name="requestService" value="digital-headquarters"
+            data-desc="One place to run the business — sales, clients, finance, marketing and staff — with AI agents working alongside your team."
+            data-price="R1,500 / month" data-mode="order">
+          <span class="request-option-title">Digital Headquarters</span>
+          <span class="request-option-price">R1,500 / month</span>
+        </label>
+        <label class="request-option">
+          <input type="radio" name="requestService" value="cyber-security"
+            data-desc="Audits, penetration testing, POPIA compliance, staff training and incident response, for any business with a website, a network or a till."
+            data-price="R1,800 / month" data-mode="order">
+          <span class="request-option-title">Cyber Security</span>
+          <span class="request-option-price">R1,800 / month</span>
+        </label>
+        <label class="request-option">
+          <input type="radio" name="requestService" value="ai-camera"
+            data-desc="Live view and AI reporting set beside your real sales, so you can see whether the floor matches the till. Hardware quoted separately."
+            data-price="R7,920 once-off" data-mode="order">
+          <span class="request-option-title">Smart AI Camera System</span>
+          <span class="request-option-price">R7,920 once-off</span>
+        </label>
+        <label class="request-option">
+          <input type="radio" name="requestService" value="custom-system"
+            data-desc="Built around how your business actually works — sales, clients, orders, stock, staff, finance, marketing and reports, with AI agents doing the work."
+            data-price="From R25,000" data-mode="order">
+          <span class="request-option-title">Custom Business System</span>
+          <span class="request-option-price">From R25,000</span>
+        </label>
+        <label class="request-option">
+          <input type="radio" name="requestService" value="storytelling-marketing"
+            data-desc="Brand and content storytelling that turns your business into a story people want to follow and share — across social, video and campaigns."
+            data-price="On request" data-mode="enquire"
+            data-subject="Storytelling Marketing Enquiry" data-message="Hi, I'd like to find out about storytelling marketing for my business.">
+          <span class="request-option-title">Storytelling Marketing</span>
+          <span class="request-option-price">On request</span>
+        </label>
+        <label class="request-option">
+          <input type="radio" name="requestService" value="own-your-system"
+            data-desc="Own your own copy of New Way OS outright instead of subscribing to Digital Headquarters. Pricing depends on scope — talk to us first."
+            data-price="Custom — talk to us" data-mode="enquire"
+            data-subject="Own Your System Pricing" data-message="Hi, I'd like to find out about owning my own copy of New Way OS.">
+          <span class="request-option-title">Own Your System</span>
+          <span class="request-option-price">Custom — talk to us</span>
+        </label>
+      </div>
+
+      <div class="request-detail" id="requestDetail" aria-live="polite">
+        <p class="muted">Select a service above to see what's included and continue.</p>
+      </div>
+
+      <div style="margin-top:20px; display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
+        <a href="https://www.newwayprojects.co.za/order" class="btn btn-gold" id="requestContinueBtn" data-wa-label="services_request_picker" target="_blank" rel="noopener" aria-disabled="true">Choose a service first</a>
+        <span class="muted" style="font-size:13px;">Opens newwayprojects.co.za — our secure order and request system, connected to Yoco for payment where a service is paid.</span>
+      </div>
+    </div>
   </div>
 </section>
 

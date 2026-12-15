@@ -344,6 +344,41 @@ section{padding:72px 0;}
 .divisions-strip{border-top:1px solid var(--line);}
 .divisions-grid{display:grid; grid-template-columns:repeat(4,1fr); gap:0;}
 
+/* ---------- Request / order picker (fulfil an order right on the site) ---------- */
+.request-picker{
+  margin-top:52px; padding-top:40px; border-top:1px solid var(--line);
+}
+.request-picker h3{font-size:22px; margin:10px 0 10px;}
+.request-options{
+  display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin-top:24px;
+}
+.request-option{
+  position:relative; display:flex; flex-direction:column; gap:6px;
+  background:var(--bg-panel-2); border:1px solid var(--line); border-radius:var(--radius);
+  padding:18px 18px 16px; cursor:pointer; transition:border-color .2s, box-shadow .2s;
+}
+.request-option:hover{border-color:var(--line-blue);}
+.request-option input{position:absolute; top:16px; right:16px; width:16px; height:16px; accent-color:var(--neon-blue); margin:0;}
+.request-option:has(input:checked){
+  border-color:var(--neon-blue); box-shadow:0 0 0 1px var(--neon-blue), 0 0 20px rgba(47,107,255,.25);
+  background:linear-gradient(160deg, var(--bg-panel-2) 0%, rgba(29,78,216,0.14) 100%);
+}
+.request-option-title{font-family:'Inter Tight',sans-serif; font-weight:600; font-size:15px; color:var(--heading); padding-right:26px;}
+.request-option-price{font-size:13px; color:var(--muted);}
+.request-detail{
+  margin-top:22px; padding:18px 20px; border:1px dashed var(--line); border-radius:var(--radius);
+  background:rgba(255,255,255,0.02); min-height:28px;
+}
+.request-detail p{margin:0; color:var(--body); font-size:14.5px; line-height:1.6;}
+.request-detail .request-detail-title{display:block; font-family:'Inter Tight',sans-serif; font-weight:600; color:var(--heading); margin-bottom:6px; font-size:14.5px;}
+#requestContinueBtn[aria-disabled="true"]{opacity:.45; pointer-events:none;}
+@media (max-width: 900px){
+  .request-options{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width: 640px){
+  .request-options{grid-template-columns:1fr;}
+}
+
 /* ---------- Founder bio: compact, elegant two-column ---------- */
 .founder-card{
   display:grid; grid-template-columns:200px 1fr; gap:36px; align-items:center;
@@ -530,26 +565,15 @@ section{padding:72px 0;}
 /* Live, visible photographic wash behind the "New Way OS in 2028" section */
 .system-2028-bg{position:relative; isolation:isolate;}
 .system-2028-bg::before{
-  content:''; position:absolute; inset:-8% -4%; z-index:-1;
+  content:''; position:absolute; inset:-8% -4%; z-index:-1; opacity:.65;
   background-image:url('../img/system-circuit-bg.jpg');
   background-size:115% auto; background-position:78% 8%; background-repeat:no-repeat;
   -webkit-mask-image:radial-gradient(ellipse 130% 110% at 50% 25%, #000 75%, transparent 100%);
   mask-image:radial-gradient(ellipse 130% 110% at 50% 25%, #000 75%, transparent 100%);
-  animation:circuitDrift 16s ease-in-out infinite;
 }
 .system-2028-bg::after{
   content:''; position:absolute; inset:0; z-index:-1; pointer-events:none;
   background:radial-gradient(ellipse 65% 55% at 78% 10%, rgba(47,107,255,.22) 0%, rgba(47,107,255,0) 75%);
-  animation:circuitPulse 5.5s ease-in-out infinite;
-}
-@keyframes circuitDrift{
-  0%{background-position:78% 8%; opacity:.55;}
-  50%{background-position:68% 18%; opacity:.8;}
-  100%{background-position:78% 8%; opacity:.55;}
-}
-@keyframes circuitPulse{
-  0%,100%{opacity:.55;}
-  50%{opacity:1;}
 }
 .media-frame.featured-hands{box-shadow:0 0 0 1px var(--line-blue), 0 20px 50px -16px rgba(29,78,216,.45);}
 
