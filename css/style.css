@@ -54,9 +54,12 @@ em, i.accent, .accent-serif{
 /* ---------- Header / logo ---------- */
 .site-header{
   position:sticky; top:0; z-index:500;
-  background:rgba(0,0,0,0.9);
-  backdrop-filter:blur(10px);
   border-bottom:1px solid var(--line);
+}
+.site-header::before{
+  content:''; position:absolute; inset:0; z-index:-1;
+  background:rgba(0,0,0,0.9);
+  backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
 }
 .header-inner{display:flex; align-items:center; justify-content:space-between; padding:16px 24px; gap:24px;}
 .logo{display:flex; align-items:center; gap:10px;}
@@ -256,15 +259,48 @@ em, i.accent, .accent-serif{
 .hero-headline .accent-blue{color:var(--neon-blue); text-shadow:0 0 22px rgba(47,107,255,.6);}
 .hero-eyebrow{
   font-family:'Inter Tight',sans-serif; font-weight:700; font-size:13.5px; letter-spacing:.16em;
-  text-transform:uppercase; color:var(--heading); margin-bottom:6px; position:relative; z-index:1;
+  text-transform:uppercase; color:var(--heading); margin-bottom:22px; position:relative; z-index:1;
 }
-.hero-subtag{color:var(--muted); font-size:14.5px; letter-spacing:.03em; margin-bottom:26px; position:relative; z-index:1;}
-.hero-description{max-width:600px; margin:0 auto 34px; color:var(--body); font-size:15px; line-height:1.7; position:relative; z-index:1;}
+.hero-mid-panel{
+  background:#04060c; border:1px solid rgba(255,255,255,.07); border-radius:18px;
+  padding:26px 30px; margin:0 auto 32px; max-width:620px; position:relative; z-index:1;
+}
+.hero-badge{
+  display:inline-block; font-family:'Inter Tight',sans-serif; font-weight:700; font-size:11px;
+  letter-spacing:.14em; text-transform:uppercase; color:var(--gold);
+  border:1px solid rgba(212,173,122,.4); border-radius:999px; padding:6px 16px; margin-bottom:16px;
+}
+.hero-subtag{color:var(--muted); font-size:14.5px; letter-spacing:.03em; margin-bottom:14px; position:relative; z-index:1;}
+.hero-description{max-width:600px; margin:0 auto; color:var(--body); font-size:15px; line-height:1.7; position:relative; z-index:1;}
 .hero-ctas{display:flex; gap:16px; flex-wrap:wrap; justify-content:center; position:relative; z-index:1;}
 .hero-cta-primary{box-shadow:0 0 0 1px rgba(47,107,255,.4), 0 18px 40px -14px rgba(47,107,255,.65), 0 0 30px rgba(47,107,255,.35);}
 .hero-cta-secondary{background:rgba(255,255,255,.03);}
 @media (prefers-reduced-motion: reduce){
   .hero-wave, .hero-particles, .hero-logo-float, .hero-logo-stage::before{animation:none;}
+}
+
+/* ---------- What We Do: black section with glow points ---------- */
+#whatwedo{position:relative; overflow:hidden; background:#05070d;}
+#whatwedo::before, #whatwedo::after{
+  content:''; position:absolute; border-radius:50%; filter:blur(60px); z-index:0; pointer-events:none;
+}
+#whatwedo::before{
+  width:360px; height:360px; top:-140px; left:-100px;
+  background:radial-gradient(circle, rgba(47,107,255,.3) 0%, transparent 70%);
+  animation:sectionGlowPulse 9s ease-in-out infinite;
+}
+#whatwedo::after{
+  width:300px; height:300px; bottom:-120px; right:-80px;
+  background:radial-gradient(circle, rgba(47,107,255,.24) 0%, transparent 70%);
+  animation:sectionGlowPulse 11s ease-in-out infinite reverse;
+}
+#whatwedo .container{position:relative; z-index:1;}
+@keyframes sectionGlowPulse{
+  0%,100%{opacity:.65;}
+  50%{opacity:1;}
+}
+@media (prefers-reduced-motion: reduce){
+  #whatwedo::before, #whatwedo::after{animation:none;}
 }
 
 /* ---------- What We Do (clean, minimal, no icons) ---------- */
@@ -870,9 +906,11 @@ section{padding:72px 0;}
   .hero-moon{top:-20px; right:-26px; width:22px; height:22px;}
   .hero-moon::before{width:19px; height:19px; top:-4px; left:-8px;}
   .hero-headline{font-size:28px; margin-bottom:12px;}
-  .hero-eyebrow{font-size:11.5px; letter-spacing:.12em;}
-  .hero-subtag{font-size:13px; margin-bottom:16px;}
-  .hero-description{font-size:14px; margin-bottom:22px; line-height:1.6;}
+  .hero-eyebrow{font-size:11.5px; letter-spacing:.12em; margin-bottom:16px;}
+  .hero-mid-panel{padding:20px 20px; margin-bottom:22px;}
+  .hero-badge{font-size:10px; padding:5px 13px; margin-bottom:12px;}
+  .hero-subtag{font-size:13px; margin-bottom:12px;}
+  .hero-description{font-size:14px; margin-bottom:0; line-height:1.6;}
   .hero-ctas{gap:12px; margin-bottom:46px;}
   .hero-ctas .btn{padding:13px 22px; font-size:13.5px;}
   .floating-actions{right:14px; bottom:14px;}
