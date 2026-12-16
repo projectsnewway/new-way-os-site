@@ -901,6 +901,35 @@ section{padding:72px 0;}
 .case-callout.objective{border-left-color:var(--gold-deep);}
 .case-callout p:last-child{margin-bottom:0;}
 .case-focus-tags{color:var(--muted); font-size:13px; letter-spacing:.02em; margin-bottom:18px;}
+.status-chip.is-pilot{background:rgba(47,107,255,.12); color:var(--neon-blue); border:1px solid rgba(47,107,255,.4);}
+
+/* ---------- Systems We Have Built (card grid + individual pages) ---------- */
+.systems-grid{
+  display:grid; grid-template-columns:repeat(auto-fit, minmax(260px,1fr)); gap:1px;
+  background:var(--line); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;
+  margin-top:28px;
+}
+.system-card{background:#05070d; padding:30px 26px; display:flex; flex-direction:column; gap:12px; transition:background .2s;}
+.system-card:hover{background:#0a0d18;}
+.system-card .system-card-logo{
+  background:#ffffff; border-radius:8px; padding:6px 12px; height:40px; width:fit-content;
+  display:flex; align-items:center; justify-content:center; border:1px solid var(--line);
+}
+.system-card .system-card-logo img{max-height:100%; max-width:110px; object-fit:contain;}
+.system-card .system-card-mark{
+  height:40px; display:flex; align-items:center; font-family:'Cormorant Garamond',serif; font-size:19px;
+  color:var(--heading); letter-spacing:.01em;
+}
+.system-card h3{font-size:18px; margin-bottom:0;}
+.system-card p{color:var(--muted); font-size:14px; margin:0; flex-grow:1;}
+.system-card .system-tags{display:flex; flex-wrap:wrap; gap:6px; margin:2px 0 0;}
+.system-card .system-tags span{
+  font-size:11px; font-weight:600; letter-spacing:.03em; color:var(--muted);
+  border:1px solid var(--line); border-radius:999px; padding:4px 10px; font-family:'Inter Tight',sans-serif;
+}
+.system-card .whatwedo-link{color:var(--neon-blue); font-weight:600; font-size:13.5px; margin-top:4px;}
+
+.case-study .page-foot-ctas{display:flex; gap:14px; flex-wrap:wrap; margin-top:40px; padding-top:32px; border-top:1px solid var(--line);}
 
 /* ---------- Section-ending mini CTA (a clear next step where a section used to just stop) ---------- */
 .section-cta{margin-top:28px; font-size:14.5px;}
