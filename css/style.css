@@ -512,7 +512,8 @@ section{padding:72px 0;}
 
 /* ---------- Request / order picker (fulfil an order right on the site) ---------- */
 .request-picker{
-  margin-top:52px; padding-top:40px; border-top:1px solid var(--line);
+  margin-top:52px; padding:40px 32px; border-top:1px solid var(--line);
+  background:linear-gradient(160deg, #2b0f16 0%, #1c0c13 100%); border-radius:var(--radius);
 }
 .request-picker h3{font-size:22px; margin:10px 0 10px;}
 .request-options{
@@ -520,14 +521,14 @@ section{padding:72px 0;}
 }
 .request-option{
   position:relative; display:flex; flex-direction:column; gap:6px;
-  background:var(--bg-panel-2); border:1px solid var(--line); border-radius:var(--radius);
+  background:#132b5c; border:1px solid var(--line); border-radius:var(--radius);
   padding:18px 18px 16px; cursor:pointer; transition:border-color .2s, box-shadow .2s;
 }
 .request-option:hover{border-color:var(--line-blue);}
 .request-option input{position:absolute; top:16px; right:16px; width:16px; height:16px; accent-color:var(--neon-blue); margin:0;}
 .request-option:has(input:checked){
   border-color:var(--neon-blue); box-shadow:0 0 0 1px var(--neon-blue), 0 0 20px rgba(47,107,255,.25);
-  background:linear-gradient(160deg, var(--bg-panel-2) 0%, rgba(29,78,216,0.14) 100%);
+  background:linear-gradient(160deg, #132b5c 0%, rgba(29,78,216,0.25) 100%);
 }
 .request-option-title{font-family:'Inter Tight',sans-serif; font-weight:600; font-size:15px; color:var(--heading); padding-right:26px;}
 .request-option-price{font-size:13px; color:var(--muted);}
