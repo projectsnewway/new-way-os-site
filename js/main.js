@@ -119,12 +119,46 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   }
 
-  // Track the moment someone actually sends the enquiry form (hands off to their
-  // email app), separate from just starting one via a button above.
+  // Submit the enquiry form directly (no email app, no page reload). Falls back to
+  // a normal form POST — which still works without JS, just with a redirect — if
+  // fetch isn't available or the request fails outright.
   document.querySelectorAll('#enquiryForm').forEach(function (form) {
-    form.addEventListener('submit', function () {
+    var statusEl = form.querySelector('.form-status');
+    var submitBtn = form.querySelector('button[type="submit"]');
+    var btnDefaultText = submitBtn ? submitBtn.textContent : '';
+
+    if (!window.fetch) { return; } // no fetch: let the form submit normally
+
+    form.addEventListener('submit', function (e) {
       var messageField = form.querySelector('[name="message"]');
       trackClick('enquiry_submit', messageField ? messageField.value.slice(0, 60) : 'enquiry');
+
+      e.preventDefault();
+      var action = form.getAttribute('action');
+      var ajaxEndpoint = action.replace('https://formsubmit.co/', 'https://formsubmit.co/ajax/');
+
+      if (submitBtn) { submitBtn.disabled = true; submitBtn.textContent = 'Sending…'; }
+      if (statusEl) { statusEl.className = 'form-status is-pending'; statusEl.textContent = 'Sending your message…'; }
+
+      fetch(ajaxEndpoint, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(form)
+      })
+        .then(function (res) { if (!res.ok) { throw new Error('send failed'); } return res.json(); })
+        .then(function () {
+          form.reset();
+          if (statusEl) { statusEl.className = 'form-status is-success'; statusEl.textContent = "Thanks — your message is in. We'll reply within 24 hours."; }
+        })
+        .catch(function () {
+          if (statusEl) {
+            statusEl.className = 'form-status is-error';
+            statusEl.textContent = "That didn't go through. Please WhatsApp us on 072 728 5062, or email projects@newwayprojects.co.za directly.";
+          }
+        })
+        .finally(function () {
+          if (submitBtn) { submitBtn.disabled = false; submitBtn.textContent = btnDefaultText; }
+        });
     });
   });
 });

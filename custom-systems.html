@@ -245,18 +245,24 @@
     <p class="lede">Write your message below — we'll get back to you within 24 hours.</p>
     <p class="trust-note"><span class="trust-icon">&#128274;</span>Your details go only to New Way Projects — never sold or shared. Payments anywhere on this site run through Yoco's own secure checkout, and we follow POPIA in how we handle your data.</p>
     <div class="grid-2" style="margin-top:30px; align-items:start;">
-      <form id="enquiryForm" action="mailto:projects@newwayprojects.co.za" method="post" enctype="text/plain" style="display:flex; flex-direction:column; gap:14px;">
+      <form id="enquiryForm" action="https://formsubmit.co/projects@newwayprojects.co.za" method="POST" style="display:flex; flex-direction:column; gap:14px;">
+        <input type="hidden" name="_subject" value="New website enquiry — New Way Projects">
+        <input type="hidden" name="_template" value="table">
+        <input type="hidden" name="_captcha" value="false">
+        <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
         <input type="text" name="name" placeholder="Your Name" required style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
         <input type="email" name="email" placeholder="Email Address" required style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
         <input type="tel" name="phone" placeholder="Phone Number" style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
         <input type="text" name="business" placeholder="Business Name" style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif;">
         <textarea name="message" placeholder="Tell us what you need" rows="4" required style="background:var(--bg-panel-2); border:1px solid var(--line); border-radius:8px; padding:13px 16px; color:var(--heading); font-family:'Inter',sans-serif; resize:vertical;"></textarea>
         <button type="submit" class="btn btn-gold" style="border:none; cursor:pointer;">Send Message</button>
-        <p class="muted" style="font-size:13px; margin:0;">Opens your email app to send this to projects@newwayprojects.co.za — if nothing happens when you click Send, your device has no default mail app set, and you can email us directly at that address instead.</p>
+        <p class="muted" style="font-size:13px; margin:0;">Sent straight to projects@newwayprojects.co.za — no email app needed. If anything goes wrong, WhatsApp us on 072 728 5062 or email us directly at that address.</p>
+        <div class="form-status" id="enquiryFormStatus" aria-live="polite"></div>
       </form>
       <div>
         <p><strong style="color:var(--heading);">Phone / WhatsApp:</strong> +27 72 728 5062</p>
         <p><strong style="color:var(--heading);">Email:</strong> projects@newwayprojects.co.za</p>
+        <p><strong style="color:var(--heading);">Location:</strong> Johannesburg, Gauteng · Serving clients nationwide across South Africa</p>
         <a href="https://wa.me/27727285062" class="btn btn-outline" style="margin-top:10px;" data-wa-label="enquire_chat">Chat on WhatsApp</a>
       </div>
     </div>
