@@ -61,6 +61,7 @@ em, i.accent, .accent-serif{
   background:rgba(0,0,0,0.9);
   backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px);
 }
+.site-header .container{max-width:1400px;}
 .header-inner{display:flex; align-items:center; justify-content:space-between; padding:16px 24px; gap:24px;}
 .logo{display:flex; align-items:center; gap:10px;}
 .logo-icon{width:34px; height:34px; object-fit:contain;}
@@ -73,6 +74,7 @@ em, i.accent, .accent-serif{
 .site-nav a{
   font-family:'Inter Tight',sans-serif; font-size:12.5px; font-weight:500;
   letter-spacing:.07em; text-transform:uppercase; color:var(--body); transition:color .15s;
+  white-space:nowrap;
 }
 .site-nav a:hover, .site-nav a.current{color:var(--neon-blue);}
 .nav-cta{
@@ -1015,13 +1017,17 @@ section{padding:72px 0;}
   .founder-card{grid-template-columns:1fr; text-align:center;}
   .founder-card .portrait{max-width:200px; margin:0 auto;}
 }
-@media (max-width: 860px){
+/* Nav collapses to the slide-out menu well before the desktop row runs out of room
+   for all the links plus the CTA pill, so laptops never see mid-word wrapping. */
+@media (max-width: 1440px){
   .site-nav{position:fixed; top:68px; left:0; right:0; bottom:0; background:var(--bg);
     flex-direction:column; align-items:flex-start; padding:28px 24px; gap:4px;
     transform:translateX(100%); transition:transform .2s; overflow-y:auto;}
   .site-nav.open{transform:translateX(0);}
-  .site-nav a{padding:14px 0; width:100%; border-bottom:1px solid var(--line);}
+  .site-nav a{padding:14px 0; width:100%; border-bottom:1px solid var(--line); white-space:normal;}
   .nav-toggle{display:flex;}
+}
+@media (max-width: 860px){
   .grid-2, .grid-3, .grid-4{grid-template-columns:1fr;}
   .divisions-grid{grid-template-columns:1fr 1fr;}
   .offers-row{grid-template-columns:1fr;}
