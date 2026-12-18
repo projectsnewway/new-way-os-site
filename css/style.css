@@ -951,6 +951,46 @@ section{padding:72px 0;}
 .service-item .offer-price{margin-bottom:0; text-align:right;}
 .service-item p{max-width:640px;}
 
+/* ---------- Services you can order today (flat cards, no glow/shadow) ---------- */
+.service-today-featured{
+  display:flex; flex-direction:column; gap:14px;
+  background:#05070d; border:2px solid var(--neon-blue); border-radius:var(--radius);
+  padding:34px 36px; margin-top:28px; transition:background .2s;
+}
+.service-today-featured:hover{background:#0a0d18;}
+.service-today-badge{
+  display:inline-block; align-self:flex-start; font-size:11px; font-weight:700; letter-spacing:.06em;
+  text-transform:uppercase; color:var(--neon-blue); border:1px solid var(--line-blue); border-radius:999px;
+  padding:5px 13px; font-family:'Inter Tight',sans-serif;
+}
+.service-today-featured h3{font-size:25px; margin-bottom:0;}
+.services-today-grid{
+  display:grid; grid-template-columns:repeat(3,1fr); gap:1px; margin-top:16px;
+  background:var(--line); border:1px solid var(--line); border-radius:var(--radius); overflow:hidden;
+}
+.service-today-card{
+  background:#05070d; padding:28px 26px; display:flex; flex-direction:column; gap:10px; transition:background .2s;
+}
+.service-today-card:hover{background:#0a0d18;}
+.service-today-card h3{font-size:18px; margin-bottom:0;}
+.service-today-line{color:var(--muted); font-size:14px; margin:0; flex-grow:1;}
+.service-today-meta{display:flex; align-items:center; gap:10px; flex-wrap:wrap;}
+.service-today-price{font-family:'Inter Tight',sans-serif; font-weight:700; font-size:17px; color:var(--heading);}
+.service-today-turnaround{
+  font-size:11.5px; color:var(--muted); border:1px solid var(--line); border-radius:999px; padding:4px 11px;
+  font-family:'Inter Tight',sans-serif;
+}
+.service-today-featured .service-today-meta{gap:14px;}
+.service-today-featured .service-today-price{font-size:21px;}
+.service-today-card .btn, .service-today-featured .btn{align-self:flex-start; margin-top:4px; pointer-events:none;}
+@media (max-width:900px){
+  .services-today-grid{grid-template-columns:repeat(2,1fr);}
+}
+@media (max-width:640px){
+  .services-today-grid{grid-template-columns:1fr;}
+  .service-today-featured{padding:26px 24px;}
+}
+
 /* ---------- Trust / safety note (honest, no fabricated badges) ---------- */
 .trust-note{
   max-width:640px; line-height:1.6;
